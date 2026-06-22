@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Harshita",
+        "email": "harshita@gmail.com",
+        "course": "AI-ML"
+    },
+    {
+        "name": "Sofiya",
+        "email": "sofiya@gmail.com",
+        "course": "CSE"
+    },
+    {
+        "name": "Riya",
+        "email": "riya@gmail.com",
+        "course": "ECE"
+    }
+]

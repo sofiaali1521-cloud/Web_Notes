@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1> use page.....</h1>
+    <h1>name:<%= sofiya.name %>
+    </h1>
+    <p>roll no = <%=dipesh.roll %>
+    </p>
+    <h2>color = <%=color %>
+    </h2>
+    <% if(sofiya.age<18){ %>
+        <h2>vote nhi de sakti</h2>
+    <% } else { %>
+            <h2>vote de sakti h</h2>
+    <% } %>
+
+    <% for(let i=0; i<21; i++){  %>
+        <%=i %> <br>
+    <% } %>
+</body>
+
+</html>
